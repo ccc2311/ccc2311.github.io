@@ -101,6 +101,15 @@
     h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; }
     .sections p { margin: 0; color: var(--secondary); }
 
+
+    .entries {
+      display: grid;
+      gap: .7rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
     @media (max-width: 34rem) {
       .sections section { grid-template-columns: 1fr; padding-block: 1.2rem; }
     }
@@ -115,7 +124,7 @@
         <ul class="navigation">
           <li><a href="#cv">CV</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#blog">Blog</a></li>
+          <li><a href="./blog.html">Blog</a></li>
           <li><a href="https://github.com/ccc2311">GitHub</a></li>
         </ul>
       </nav>
@@ -138,7 +147,10 @@
         </section>
         <section id="blog" aria-labelledby="blog-heading">
           <h2 id="blog-heading">Blog</h2>
-          <p><a href="./Biomarker_Review_EN.html">Seven Types of Biomarkers in Clinical Research</a></p>
+          <ul class="entries">
+            <li><a href="./why-do-twins-take-different-paths.html">Why Do Twins Take Different Paths?</a></li>
+            <li><a href="./Biomarker_Review_EN.html">Seven Types of Biomarkers in Clinical Research</a></li>
+          </ul>
         </section>
       </div>
     </main>
